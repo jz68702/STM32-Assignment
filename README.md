@@ -37,4 +37,4 @@ Register-level CMSIS implementation on the **STM32F446RE Nucleo-64** (no HAL).
 | <img width="673" height="1099" alt="Screenshot 2026-12-08 211324" src="https://github.com/user-attachments/assets/dbce4b48-6647-458a-9c60-40b3ffe9724e" /> | <img width="670" height="1090" alt="Screenshot 2026-12-08 211349" src="https://github.com/user-attachments/assets/beb03199-c6ba-4aa8-a0ae-3451bf46155c" /> |
 ### Live Hardware Demo (`PA5` / `LD2` at 1.0 Hz)
 On-board green LED `LD2` (`PA5`) toggling at **1.0 Hz** (500 ms ON / 500 ms OFF) using atomic `GPIOA->BSRR` writes on the STM32F446RE Nucleo-64.
-
+<img src="blinky.gif" width="280" />
